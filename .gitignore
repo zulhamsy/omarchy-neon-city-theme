@@ -1,0 +1,7 @@
+# Marker written by Aether when it manages this theme; keep it local.
+.aether-managed
+
+# Editor / OS cruft
+*.bak
+*.swp
+.DS_Store
